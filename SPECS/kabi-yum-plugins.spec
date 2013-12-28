@@ -1,6 +1,6 @@
 Name:		kabi-yum-plugins
 Version:	1.0
-Release:	1%{?dist}
+Release:	2%{?dist}
 Summary:	The Red Hat Enterprise Linux kernel ABI yum plugin
 
 Group:		System Environment/Kernel
@@ -40,6 +40,9 @@ rm -rf $RPM_BUILD_ROOT
 %config(noreplace) %{_sysconfdir}/yum/pluginconf.d/kabi.conf
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.0-2
+- Mass rebuild 2013-12-27
+
 * Thu Aug 08 2013 Jiri Olsa <jolsa@redhat.com> - 1.0-1
 - fix kernel-abi-whitelists dependency
 - Resolves: #994409
