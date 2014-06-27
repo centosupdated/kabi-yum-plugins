@@ -1,11 +1,11 @@
 Name:		kabi-yum-plugins
 Version:	1.0
 Release:	2%{?dist}
-Summary:	The Red Hat Enterprise Linux kernel ABI yum plugin
+Summary:	The CentOS Linux kernel ABI yum plugin
 
 Group:		System Environment/Kernel
 License:	GPLv2
-URL:		http://www.redhat.com/
+URL:		http://www.centos.org/
 Source0:	kabi-yum-plugins-%{version}.tar.bz2
 BuildRoot:	%(mktemp -ud %{_tmppath}/%{name}-%{version}-%{release}-XXXXXX)
 BuildArch:	noarch
@@ -17,7 +17,7 @@ Requires:	yum >= 3.2.25-12
 
 %description
 The kABI yum plugins package contains a yum plugin that can be used in order
-to enforce that only those third party kernel module packages meeting Red Hat
+to enforce that only those third party kernel module packages meeting CentOS 
 kernel ABI requirements are installed. The plugin requires that those drivers
 be packaged in accordance with Red Hat Driver Update Program guidelines.
 
@@ -40,6 +40,9 @@ rm -rf $RPM_BUILD_ROOT
 %config(noreplace) %{_sysconfdir}/yum/pluginconf.d/kabi.conf
 
 %changelog
+* Fri Jun 27 2014 Johnny Hughes <johnny@centos.org> - 1.0-2.el7.centos
+- Change Branding in the SPEC
+
 * Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.0-2
 - Mass rebuild 2013-12-27
 
