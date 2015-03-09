@@ -20,7 +20,7 @@ Requires:	yum >= 3.2.25-12
 The kABI yum plugins package contains a yum plugin that can be used in order
 to enforce that only those third party kernel module packages meeting CentOS
 kernel ABI requirements are installed. The plugin requires that those drivers
-be packaged in accordance with Red Hat Driver Update Program guidelines.
+be packaged in accordance with CentOS Driver Update Program guidelines.
 
 %prep
 %setup -q
