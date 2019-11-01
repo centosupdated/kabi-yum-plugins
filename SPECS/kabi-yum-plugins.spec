@@ -42,6 +42,11 @@ rm -rf $RPM_BUILD_ROOT
 %config(noreplace) %{_sysconfdir}/yum/pluginconf.d/kabi.conf
 
 %changelog
+* Fri Nov 01 2019 CentOS Sources <bugs@centos.org> - 1.0-3.el7.centos
+- adjust summary
+- adjust url
+- adjust description
+
 * Thu Sep 11 2014 Jiri Olsa <jolsa@redhat.com> - 1.0-3
 - Fix kabi location path. (BZ#1112731)
 
